@@ -213,7 +213,9 @@ so that every result can be reproduced.
 ```
 
 ## Contributing
-Pull requests and github issues are welcome. For major changes, please open an issue first to discuss what you would like to change.
+
+We're glad you're interested in improving Theta! Bug reports, questions, and feature ideas are very welcome as [GitHub issues](https://github.com/weightspacelabs/theta/issues).
+New pull requests are currently limited to maintainers while we set up a Contributor License Agreement (CLA). Once it's in place, outside contributions will reopen. 
 
 ## License
 
