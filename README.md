@@ -5,7 +5,7 @@
 
 Encode model weights into a compact, differentiable latent space—and decode them back into functional networks.
 
-[Blog](https://weightspacelabs.ai/theta/?utm_source=github&utm_medium=readme&utm_campaign=theta-release) · [Models](https://huggingface.co/collections/weightspacelabs/theta) · [Quickstart](notebooks/quickstart.ipynb)
+[Blog](https://weightspacelabs.ai/theta/?utm_source=github&utm_medium=readme&utm_campaign=theta-release) · [Arxiv](https://arxiv.org/abs/2612.25075) · [Models](https://huggingface.co/collections/weightspacelabs/theta) · [Quickstart](notebooks/quickstart.ipynb)
 
 [![PyPI](https://img.shields.io/badge/PyPI-wsl--theta-blue)](https://pypi.org/project/wsl-theta/)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue)](https://pypi.org/project/wsl-theta/)
