@@ -205,9 +205,10 @@ so that every result can be reproduced.
 @article{wsl2026theta,
   author = {Knyazev, Boris and Lutz, Urban and Falk, Damian and Jin, David and Asefaw, Aron and Meynent, L{\'e}o and Gr{\"a}vinghoff, Moritz and Ettling, Tobias and Tzevelekakis, Konstantinos and St{\"a}deli, Rico and Borth, Damian},
   title = {Theta: A Foundation Model of Neural Networks},
-  journal = {Weight Space Labs: Blog},
+  journal = {arXiv preprint arXiv:2612.25075},
   year = {2026},
-  note = {https://weightspacelabs.ai/theta/}
+  url = {https://arxiv.org/abs/2612.25075},
+  note = {Blog: \url{https://weightspacelabs.ai/theta/}}
 }
 ```
 
