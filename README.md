@@ -26,7 +26,7 @@ Encode model weights into a compact, differentiable latent space—and decode th
 
 ---
 
-## Why weight space?
+## Weights as a new data modality
 
 Today's neural networks learn from text, images, or code. 
 **Theta** learns from the networks themselves by encoding and decoding model weights directly. 
@@ -34,7 +34,7 @@ Its largest checkpoint is a [3B-parameter transformer](https://huggingface.co/we
 trained on **50,000 open-weight models**, curated from more than 3.2 million models on [Hugging Face](https://huggingface.co/). 
 It compresses models into a compact latent space where they can be compared, refined, and optimized. 
 Despite being trained only to reconstruct weights (not functions of weights), 
-Theta already shows useful capabilities: related models fall together in the latent space; an ImageNet ResNet-50 reaches **60.4% top-1 accuracy** after reconstruction and **67.4%** after 10 refinement steps (original: 76.3%); and a small CIFAR-10 CNN reaches 66% test accuracy in **2.8× fewer steps** than Adam on its weights.
+Theta already shows multiple capabilities: related models fall together in the latent space; an ImageNet ResNet-50 reaches **60.4% top-1 accuracy** after reconstruction and **67.4%** after 10 refinement steps (original: 76.3%); and a small CIFAR-10 CNN reaches 66% test accuracy in **2.8× fewer steps** than Adam on its weights.
 
 ![What Theta can do today](docs/assets/tldr_panels_0.5x.gif)
 
@@ -189,13 +189,14 @@ so that every result can be reproduced.
 
 ## Related work
 
-[![SANE — Schürholt et al.](https://img.shields.io/badge/SANE-Sch%C3%BCrholt%20et%20al.-b31b1b.svg)](https://arxiv.org/abs/2406.09997)
+[![SANE — Schürholt et al.](https://img.shields.io/badge/SANE-ICML%2026-blue.svg)](https://arxiv.org/abs/2406.09997)
 [![HuggingSANE — Falk et al.](https://img.shields.io/badge/HuggingSANE-Falk%20et%20al.-b31b1b.svg)](https://arxiv.org/abs/2510.02096)
-[![GeoSANE — Hanna et al.](https://img.shields.io/badge/GeoSANE-Hanna%20et%20al.-b31b1b.svg)](https://arxiv.org/abs/2603.23408)
-[![WeightCLIP — Asefaw et al.](https://img.shields.io/badge/WeightCLIP-Asefaw%20et%20al.-b31b1b.svg)](https://arxiv.org/abs/2607.03551)
+[![GeoSANE — Hanna et al.](https://img.shields.io/badge/GeoSANE-CVPR%2026-blue.svg)](https://openaccess.thecvf.com/content/CVPR2026/papers/Hanna_GeoSANE_Learning_Geospatial_Representations_from_Models_Not_Data_CVPR_2026_paper.pdf)
+[![WeightCLIP — Asefaw et al.](https://img.shields.io/badge/WeightCLIP-ICML%2026-blue.svg)](https://arxiv.org/abs/2607.03551)
 [![NiNo — Knyazev et al.](https://img.shields.io/badge/NiNo-Knyazev%20et%20al.-b31b1b.svg)](https://arxiv.org/abs/2409.04434)
 [![GHN-3 — Knyazev et al.](https://img.shields.io/badge/GHN--3-Knyazev%20et%20al.-b31b1b.svg)](https://arxiv.org/abs/2303.04143)
-[![Weight Space Learning needs to unify benchmarking!](https://img.shields.io/badge/WSL%20Benchmarking-NeurIPS-blue.svg)](https://openreview.net/forum?id=r2QmG8OjJ9)
+[![Weight Space Learning needs to unify benchmarking!](https://img.shields.io/badge/WSL%20Benchmarking-NeurIPS%2026-blue.svg)](https://openreview.net/forum?id=r2QmG8OjJ9)
+
 [![A Survey of Weight Space Learning — Han et al.](https://img.shields.io/badge/WSL%20Survey-Han%20et%20al.-b31b1b.svg)](https://arxiv.org/abs/2603.10090)
 [![Awesome Weight Space Learning](https://img.shields.io/badge/Awesome%20WSL-GitHub-blue.svg)](https://github.com/Zehong-Wang/Awesome-Weight-Space-Learning)
 
